@@ -1,0 +1,220 @@
+:root {
+  --couleurs-principale: #ffff;
+  --couleurs-texte: #000000;
+  --taille-titre: 2rem;
+}
+:root.dark {
+  --couleurs-principale: #000000;
+  --couleurs-texte: #ffff;
+}
+.swiper {
+  width: 600px;
+  height: 300px;
+}
+.visible {
+  display: block;
+}
+
+body {
+  background-color: var(--couleurs-principale);
+  color: var(--couleurs-texte);
+  position: relative;
+  height: 30vh;
+}
+
+* {
+  font-size: 16px;
+  font-family: sans-serif;
+  margin: 0;
+}
+
+form {
+  border: 1px solid rgba(153, 153, 153, 0.6);
+}
+
+form > div {
+  margin: 30px 20px;
+}
+label {
+  display: block;
+  margin-bottom: 8px;
+}
+input {
+  height: 20px;
+  width: 40%;
+}
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  background: #444;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  &:hover {
+    animation: Slide 0.1s infinite;
+  }
+}
+@keyframes Slide {
+  0% {
+    transform: translate(0, 10px) rotate(0deg);
+  }
+  25% {
+    transform: translate(2px, 12px) rotate(1deg);
+  }
+  50% {
+    transform: translate(-2px, 9px) rotate(-1deg);
+  }
+  75% {
+    transform: translate(2px, 11px) rotate(1deg);
+  }
+  100% {
+    transform: translate(0, 10px) rotate(0deg);
+  }
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+button {
+  margin-left: 20px;
+  margin-bottom: 30px;
+  padding: 10px 32px;
+  cursor: pointer;
+}
+.message-error {
+  border: 1px solid rgba(212, 42, 0, 1);
+  color: rgb(212, 42, 0);
+  background-color: rgba(212, 42, 0, 0.4);
+  padding: 16px 32px;
+  margin-bottom: 20px;
+  display: none;
+}
+/* Joue l'animation, dans le JS, ajoute et retire */
+.message-error.animate-error {
+  display: block;
+  animation: shake 0.2s ease-in-out;
+}
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  10%,
+  30%,
+  50%,
+  70%,
+  90% {
+    transform: translateX(-13px);
+  }
+  20%,
+  40%,
+  60%,
+  80% {
+    transform: translateX(13px);
+  }
+}
+.inscrire {
+  transition: transform 0.1s ease-in-out;
+  &:hover {
+    transform: scale(1.2);
+  }
+}
+.button-container {
+  position: relative;
+  display: inline-block;
+}
+/* explosion */
+#explosion-wrapper {
+  position: relative;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 10;
+}
+#explosion-gif {
+  display: none;
+  width: 150px;
+  height: auto;
+}
+#explosion-gif.animate-explosion {
+  display: block !important;
+  animation: popAndSpin 0.8s ease-out forwards;
+}
+@keyframes popAndSpin {
+  0% {
+    transform: scale(0) rotate(0deg);
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.5) rotate(360deg);
+    opacity: 0;
+  }
+}
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 10vh;
+}
+.loader {
+  display: none;
+  width: 50px;
+  height: 50px;
+  border: 5px solid #ddd;
+  border-top: 5px solid #3498db;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+.loader.visible {
+  display: block;
+}
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+.message-success {
+  border: 1px solid rgb(81, 150, 2);
+  color: rgb(81, 150, 2);
+  background-color: rgba(113, 212, 0, 0.4);
+  padding: 16px 32px;
+  margin-bottom: 20px;
+  display: none;
+}
+.message-success.visible {
+  display: block;
+}
+.message-error.visible {
+  display: block;
+}
+.success {
+  border: 1px solid rgb(81, 150, 2);
+  background-color: rgba(113, 212, 0, 0.4);
+}
+.error {
+  border: 1px solid rgb(150, 2, 2);
+  background-color: rgba(141, 0, 0, 0.4);
+}
+
+.flair {
+  position: fixed;
+  opacity: 0;
+  width: 50px;
+}

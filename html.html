@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS - J1</title>
+    <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Swiper -->
+  <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide"><img src="./img/flair1.webp" alt=""></div>
+      <div class="swiper-slide"><img src="./img/flair4.gif" alt=""></div>
+      <div class="swiper-slide">Slide 3</div>
+      <div class="swiper-slide">Slide 4</div>
+      <div class="swiper-slide">Slide 5</div>
+      <div class="swiper-slide">Slide 6</div>
+      <div class="swiper-slide">Slide 7</div>
+      <div class="swiper-slide">Slide 8</div>
+      <div class="swiper-slide">Slide 9</div>
+    </div>
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+  </div>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+  <!-- Initialize Swiper -->
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+    });
+  </script>
+
+
+
+<div class="message-error">
+<ul></ul>
+</div>
+<div class="message-success">
+Formulaire envoyé !
+</div>
+<form action="" method="POST" enctype="multipart/form-data">
+<div>
+<label for="pseudo">Pseudo</label>
+<input type="text" name="pseudo" id="pseudo">
+</div>
+<div>
+<label for="email">Email</label>
+<input type="email" name="email" id="email"> </div>
+<div>
+<label for="password">Mot de passe</label>
+<input type="password" name="password" id="password"> </div>
+<div>
+<label for="password2">Entrer à nouveau le mot de passe</label> <input type="password" name="password2" id="password2"> </div>
+<div class="boutton-container">
+<button type="submit" class="inscrire">S'inscrire</button>
+
+<div id="explosion-wrapper">
+  <img id="explosion-gif" src="./img/explosion.gif" alt="explosion">
+</div></div>
+<div class="loader-container">
+  <div class="loader"></div>
+</div>
+</form>
+
+<!-- GSAP -->
+<div class="content">
+  <img class="flair" src="./img/flair1.webp" alt="">
+  <img class="flair" src="./img/flair2.jpg" alt="">
+  <img class="flair" src="./img/flair3.webp" alt="">
+  <img class="flair" src="./img/flair4.gif" alt="">
+  <img class="flair" src="https://assets.codepen.io/16327/Revised+Flair-4.png" alt="">
+  <img class="flair" src="./img/flair5.jpg" alt="">
+  <img class="flair" src="./img/flair6.png" alt="">
+  <img class="flair" src="./img/fair8.jpg" alt="">
+  <img class="flair" src="https://assets.codepen.io/16327/Revised+Flair-8.png" alt="">
+  <img class="flair" src="https://assets.codepen.io/16327/Revised+Flair.png" alt="">
+  <img class="flair" src="https://assets.codepen.io/16327/Revised+Flair-1.png" alt="">
+  <img class="flair" src="https://assets.codepen.io/16327/Revised+Flair-2.png" alt="">
+  <img class="flair" src="https://assets.codepen.io/16327/Revised+Flair-3.png" alt="">
+  <img class="flair" src="https://assets.codepen.io/16327/Revised+Flair-4.png" alt="">
+  <img class="flair" src="https://assets.codepen.io/16327/Revised+Flair-5.png" alt="">
+  <img class="flair" src="https://assets.codepen.io/16327/Revised+Flair-6.png" alt="">
+  <img class="flair" src="https://assets.codepen.io/16327/Revised+Flair-7.png" alt="">
+  <img class="flair" src="https://assets.codepen.io/16327/Revised+Flair-8.png" alt="">
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
